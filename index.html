@@ -68,9 +68,7 @@ h2 { font-weight: 800; font-size: clamp(1.6rem, 4vw, 2.15rem); letter-spacing: -
 .multisig-mark i { width: 6px; height: 6px; border: 1.5px solid var(--ink); border-radius: 50%; }
 .multisig-mark i:nth-child(-n+2) { background: var(--ink); }
 .geppetto-mark { background: #efd1a2; }
-.geppetto-mark i { position: absolute; top: 10px; left: 8px; width: 17px; height: 19px; border: 1.5px solid var(--ink); border-radius: 40% 45% 45% 45%; background: var(--paper); }
-.geppetto-mark i::before { content: ""; position: absolute; width: 4px; height: 4px; background: var(--ink); border-radius: 50%; left: 7px; top: 4px; }
-.geppetto-mark i::after { content: ""; position: absolute; width: 14px; height: 3px; background: var(--red); border-radius: 2px; left: 9px; top: 9px; }
+.geppetto-mark svg { display: block; width: 100%; height: 100%; }
 @media (max-width: 41rem) {
   .hero { grid-template-columns: 1fr; padding-top: 2.6rem; gap: .5rem; }
   .mascot { min-height: 18rem; }
@@ -116,7 +114,14 @@ h2 { font-weight: 800; font-size: clamp(1.6rem, 4vw, 2.15rem); letter-spacing: -
             </div>
           </article>
           <article class="project">
-            <span class="mark geppetto-mark" aria-hidden="true"><i></i></span>
+            <span class="mark geppetto-mark" aria-hidden="true">
+              <svg viewBox="28 14 104 94" focusable="false">
+                <polygon points="38.73,63.92 76.88,50.03 43.14,24" fill="currentColor"/>
+                <path d="M 78.38,54.17 A 24.5,24.5 0 1,1 40.23,68.05 Z" fill="var(--paper)" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/>
+                <circle cx="76" cy="70.5" r="3.5" fill="currentColor"/>
+                <line x1="84.5" y1="75" x2="117.5" y2="75" stroke="var(--red)" stroke-width="7.5" stroke-linecap="round"/>
+              </svg>
+            </span>
             <div>
               <h3>Geppetto</h3>
               <p>Pinocchio for Lean, on Solana.</p>
